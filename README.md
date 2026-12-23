@@ -20,3 +20,11 @@ cat output/entry.txt   # or /output/entry.txt inside the judging sandbox
 
 Stdlib only, fully deterministic, no network, no randomness. The script
 asserts the length and word-count gates before writing the entry.
+
+## Design note
+
+The specific timestamp does the heavy lifting: "2:04 a.m. footage"
+sounds like evidence pulled from a camera, not a vague accusation.
+Then the fridge stops being a witness and becomes an extortionist —
+its silence has a price. Loss, proof, price, in 71 characters and
+13 words, comfortably inside the 100-character / under-15-word gate.
